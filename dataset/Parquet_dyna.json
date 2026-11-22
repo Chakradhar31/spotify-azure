@@ -7,12 +7,10 @@
 		},
 		"parameters": {
 			"container": {
-				"type": "string",
-				"defaultValue": "bronze"
+				"type": "string"
 			},
 			"folder": {
-				"type": "string",
-				"defaultValue": "users"
+				"type": "string"
 			},
 			"file": {
 				"type": "string"
