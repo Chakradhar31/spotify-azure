@@ -1,1 +1,1 @@
-nothing
+An end-to-end, metadata-driven data engineering pipeline on Azure that automates ingesting and transforming Spotify streaming data. Instead of hardcoding separate pipelines per table, it uses JSON configs in Azure Data Factory for dynamic CDC ingestion into ADLS Gen2, and processes Bronze/Silver/Gold layers in Azure Databricks using PySpark, Delta Live Tables, Jinja templates, and Databricks Asset Bundle
